@@ -1,6 +1,9 @@
 ## Hi there 👋
 
-<!--
+<!-- Prueba de entrega de práctica -->
+git add .
+git commit - Prueba de entrega de práctic
+git push
 **Marianapnp/MARIANAPNP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
